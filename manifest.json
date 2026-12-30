@@ -1,0 +1,9 @@
+{
+    "id":  "duplicate-name-scout",
+    "name":  "Duplicate Name Scout",
+    "version":  "0.1.0",
+    "minAppVersion":  "1.5.0",
+    "description":  "Find Markdown notes with matching names in different folders.",
+    "author":  "Wave879",
+    "isDesktopOnly":  false
+}
